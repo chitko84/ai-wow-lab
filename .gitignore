@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env*
+!.env.example
+playwright-report/
+test-results/
+*.tsbuildinfo
+# Recreated by npm ci / postinstall from the pinned MediaPipe package.
+public/vendor/mediapipe/
